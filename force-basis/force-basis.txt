@@ -1,0 +1,27 @@
+gem-name : force-basis
+basis-alpahbet : ASCII Standard
+record-input-delimiter : ' . '
+
+mode1-policy : [
+
+    -    hash each record to a bigint
+    -    take the reciprocal of each hash
+    -    create a generic, python-driven-machine-learning-program ( node-kernel ) for the resultant decimal reciprocal values ( force-input )
+    ( to interact with previous and future node-kernel implementations )
+    -    each node-kernel requires a chat-interface. Taking force-inputs from mode2-policy outputs, and returning force-input biased outputs ( force-outputs )
+
+]
+
+
+mode2-policy : [
+
+    -    hash each record to a bigint
+    -    take the reciprocal of each hash
+    -    output force-inputs to target any node-kernel chat interfaces
+
+]
+
+gem-operation ...
+
+    mode< id >
+    record-delimited-input : ...
