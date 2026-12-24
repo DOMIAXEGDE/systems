@@ -1,1 +1,7 @@
-charm . top . down . strange . bottom . up . tau . muon . electron . electron neutrino . muon neutrino . tau neutrino . photon . gluon . z boson . w boson . quark . lepton . gauge boson . higgs boson
+machine learning
+
+target force value . signal through . feedback . update target force value from feedback
+    
+'force value' = ( 1/ascii-integer-configuration )
+
+'text of ascii-integer-configuration' = learn
