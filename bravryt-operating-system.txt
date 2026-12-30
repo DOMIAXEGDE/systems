@@ -1,0 +1,69 @@
+author : Dominic Alexander Cooper Cert HE (Open)
+title : journal
+
+function-defnition ( general function composition ) {
+
+   function name,
+   function type,
+   function execution-index;
+
+}
+
+bravryt operating system
+
+                                                   10
+
+                  +-----------------------------------------------+
+                  |                                               |
+                  |                                               |
+                  |                                               |
+                  |                                               |
+                  |                                               |
+                  |                |                            +---+
+                  |                |             +-----+        |   |
+                  |                |         6   |     |        |   |
+                  |                |             |     |        |   |
+                  |                |             +-----+        |   |
+                  |                |                            |   |
+                  |                |                            |   |
+                  |                |                .           |   |
+                  |                |                            |   |
+                  |                |                            |   |
+         2       .-.       4       |         7                  |   |
+   . ---------- (   ) ------------ |                .           |   |
+                 '-'               |                            |   |
+1                                  |                            |   |
+                 3                 |                            |   |
+                                   |                            |   |
+                                   |                .           |   |
+                                   |                            |   |
+                                   |                            |   |
+                                5  |                            |   |
+                                   |                            |   |
+                                   |                            |   |    9
+                                   |             +-----+        |   |
+                                   |             |     |        |   |
+                                   |         8   +-----+        |   |
+                                   |                            |   |
+                                   |                            +---+
+
+0001
+  { measured input-force }
+0002
+  { 1 map 3 }
+0003
+  { 10 couple, 1 xor 2 }
+0004
+  { 3 map 5 }
+0005
+  { function call-stream }
+0006
+  { function_( 1 ) }
+0007
+  { function_( 2 ) to function_( n-1 ) }
+0008
+  { function_( n ) }
+0009
+  { function_( 1 ) to function_( n ) capture( packet-payload ) }
+0010
+  { function_( 1 ) to function_( n ) packet-payload }
