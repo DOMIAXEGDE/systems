@@ -43,6 +43,7 @@ bravryt operating system
                                    |                            |   |    9
                                    |             +-----+        |   |
                                    |             |     |        |   |
+                                   |             |     |        |   |
                                    |         8   +-----+        |   |
                                    |                            |   |
                                    |                            +---+
@@ -67,3 +68,22 @@ bravryt operating system
   { function_( 1 ) to function_( n ) capture( packet-payload ) }
 0010
   { function_( 1 ) to function_( n ) packet-payload }
+
+  
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\//////////////////////////////////////// START semantic-geometric filter
+
+function_0 ( bigint = 'a ^ ( b / i ) * ( c ^ ( d / j ) * e ^ ( f / k ) ) ^ ( g / h )' );
+function_1 ( SET { 2, 3, 5, 7 } as basis );
+function_2 ( SET instance_choice as ( 0 or 1 or 2 or 3 ) );
+
+bigint-symbol-basis : 'ascii';
+size_of ( alphabet-of-functions ) : 120;
+
+function_5 ( for variable in variables : set variable per computation, [ 'bigint', 'function', 'd', 'instance-choice' ] ) {
+
+  // each variable is set as per requirement per event instance
+  function_1 ( basis [ < instance_choice > ] ( bigint, < function > ) ^ -d );
+
+}
+
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\//////////////////////////////////////// END semantic-geometric filter
